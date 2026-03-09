@@ -1,0 +1,406 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+.header {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.container {
+  max-width: 100%;
+  width:100%;
+  margin: 0;
+  padding: 15px 10px;
+  display: flex;
+  align-items: center;
+  justify-content:flex-start;
+  gap: 30px;
+}
+
+.logo img {
+  width: 90px;
+  margin-right: 30px;
+    
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+ 
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000;
+  white-space: nowrap;
+  font-family: 'Times New Roman';
+  font-weight: 500;
+
+}
+
+
+.hero-video{
+  width:100%;
+  height:75vh;
+  overflow:hidden;
+}
+.hero-video video {
+  width: 100%;
+  height:100%;
+  object-fit: cover;
+}
+
+
+.website-banner img,
+section[class~="Rhythm"] img,
+section[class~="Energy"] img {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  margin-top: 2px;
+}
+
+
+.gallery-section {
+  max-width: 2200px;
+  margin: 90px auto;
+  padding: 40px 80px;
+}
+
+.gallery-section h2 {
+  text-align: left;
+  font-size: 30px;
+  margin-bottom: 100px;
+  font-family: 'Times New Roman';
+  color: #392f2f;
+}
+
+
+.six-img-row
+{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+ 
+  
+  
+}
+
+.img-card {
+  flex: 0 0 calc(25% - 15px);
+  margin-bottom: 20px;
+  }
+
+
+.img-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+
+.img-card span {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+
+.launches.header {
+  max-width: 2200px;
+  margin: 0 auto 30px;
+  padding:0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.launches.header h2 {
+  text-align: left;
+  font-size: 30px;
+  margin-bottom: 100px;
+  font-family: 'Times New Roman';
+  color:#392f2f;
+}
+
+.View-all {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  position:relative;
+  font-weight: 500;
+}
+
+.View-all::after {
+  content: "";
+  position: absolute;
+  left:0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background: #000;
+
+}
+
+.launch,.launch1,
+.launch2 {
+  max-width: 2200px;
+  margin: 60px auto;
+  display: flex;
+  padding: 0 40px;;
+  gap: 25px;
+  
+}
+
+.launch-card {
+  width: calc(100% / 6-25px);
+  text-align: center;
+  border-radius: 14px;
+}
+
+.launch-card img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+.launch-card span {
+  display:inline-block;
+  margin-top: 12px;
+  font-weight: 600;
+  padding: 6px 50px;
+  background: #df0606;
+  color:#fbf3f3;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.launch-card h3 {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.line-text {
+  font-size: 13px;
+  color: #777;
+}
+
+
+.subscribe-wrap {
+  background: linear-gradient(to right, #fff, #ffdcdc);
+  padding: 50px 0;
+}
+
+.subscribe-row {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sub-form {
+  display: flex;
+}
+
+.sub-form input {
+  padding: 14px;
+  width: 320px;
+  border: 1px solid #ccc;
+}
+
+.sub-form button {
+  padding: 14px 45px;
+  border: none;
+  background: #7fb6ce;
+  color: #fff;
+}
+
+
+.footer {
+  padding: 70px 0 30px;
+}
+
+.footer-row {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-col {
+  width: 25%;
+}
+
+.footer-col.wide {
+  width: 40%;
+}
+
+.footer-logo {
+  width: 140px;
+  margin-bottom: 15px;
+}
+
+.social i {
+  margin-right: 15px;
+  color: #aaa;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+}
+
+.footer-col ul li {
+  list-style: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 22px;
+  color: #555;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  text-align: center;
+  font-size: 14px;
+}
+
+
+
+@media (max-width: 600px) {
+
+  
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .logo img {
+    margin: 0;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  
+  .hero-video {
+    height: 45vh;
+  }
+
+ 
+  .website-banner img,
+  section[class~="Rhythm"] img,
+  section[class~="Energy"] img {
+    height: auto;
+  }
+
+ 
+  .gallery-section {
+    padding: 40px 15px;
+  }
+
+  .six-img-row {
+    display:flex;
+    flex-wrap: wrap;
+    gap:10px;
+  }
+
+  .img-card {
+    flex:0 0 calc(50% - 5px);
+    margin-bottom: 10px;
+  }
+
+  .img-card img {
+    height: 180px;
+    width:100%;
+    object-fit: cover;
+  }
+
+  
+  .launches.header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 20px;
+    gap: 10px;
+  }
+
+  .launches.header h2 {
+    margin-bottom: 20px;
+  }
+  
+   .launch,.launch1,
+  .launch2 {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap:16px;
+  }
+
+  .launch-card {
+    width: 47%;
+    
+  }
+
+  /* SUBSCRIBE */
+  .subscribe-row {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .sub-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .sub-form input {
+    width: 100%;
+  }
+
+  .sub-form button {
+    width: 100%;
+  }
+
+  
+  .footer-row {
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .footer-col,
+  .footer-col.wide {
+    width: 100%;
+  }
+}
+
+
+
+ 
+
+
+
